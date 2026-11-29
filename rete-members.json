@@ -515,5 +515,16 @@
       "Medicina di Montagna",
       "Ambienti Estremi"
     ]
+  },
+  {
+    "name": "Massimiliano Dal Pai",
+    "role": "INFERMIERE. ASUIT. Focus: Subacqueo tecnico/cave diving",
+    "img": "massimiliano-dal-pai.jpg",
+    "city": "Trento, Italia",
+    "linkedin": "https://www.linkedin.com/in/massimiliano-dal-pai-184313ba/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BZGU3lnq4Qwusf07MFLr%2BTA%3D%3D",
+    "email": "riservata",
+    "tags": [
+      "Emergenza"
+    ]
   }
 ]
