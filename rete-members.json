@@ -501,5 +501,19 @@
       "Medicina delle Spedizioni",
       "Ambienti Estremi"
     ]
+  },
+  {
+    "name": "Angelo Landolfi",
+    "role": "Medico aerospaziale e subacqueo. Aeronautica Militare",
+    "img": "angelo-landolfi.jpg",
+    "city": "Ciampino",
+    "linkedin": "https://www.linkedin.com/in/angelo-landolfi-527801153?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    "email": "riservata",
+    "tags": [
+      "Aerospaziale",
+      "Medicina Aeronautica",
+      "Medicina di Montagna",
+      "Ambienti Estremi"
+    ]
   }
 ]
