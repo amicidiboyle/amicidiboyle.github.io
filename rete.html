@@ -816,6 +816,10 @@
           <div class="profile-section-label">Presentazione</div>
           <div class="profile-bio-box"><p id="pm-bio"></p></div>
         </div>
+        <div id="pm-titoli-wrap" style="display:none">
+          <div class="profile-section-label">Titoli e certificazioni</div>
+          <div class="profile-titoli" id="pm-titoli"></div>
+        </div>
         <div id="pm-avail-wrap">
           <div class="profile-section-label">Disponibilità</div>
           <div class="profile-availability" id="pm-avail"></div>
@@ -930,6 +934,14 @@
           <label class="edit-checkbox"><input type="checkbox" id="ef-podcast" /><span data-i18n="r_edit_podcast">Ospite del podcast Sotto Pressione</span></label>
           <label class="edit-checkbox"><input type="checkbox" id="ef-research" /><span data-i18n="r_edit_research">Collaborazioni di ricerca</span></label>
         </div>
+      </div>
+
+      <div class="edit-section-block">
+        <div class="edit-section-label">
+          <span class="edit-section-icon">◈</span> Titoli e certificazioni
+        </div>
+        <div class="cand-tit" id="efTitoli"></div>
+        <input id="ef-titoli-altro" type="text" placeholder="Altri titoli riconosciuti (facoltativo)" style="margin-top:8px;width:100%" />
       </div>
 
       <div class="edit-modal__footer">
@@ -1955,6 +1967,13 @@
       if(p.podcast) availEl.innerHTML+='<span class="avail-badge avail-badge--podcast">🎙 Disponibile per il podcast</span>';
       if(p.research) availEl.innerHTML+='<span class="avail-badge avail-badge--research">🔬 Aperto a collaborazioni</span>';
       if(availWrap) availWrap.style.display = availEl.innerHTML ? '' : 'none';
+      const titEl=document.getElementById('pm-titoli'), titWrap=document.getElementById('pm-titoli-wrap');
+      if(titEl){
+        const tl=(Array.isArray(p.titoli)?p.titoli:String(p.titoli||'').split(';')).map(t=>String(t).trim()).filter(Boolean);
+        titEl.innerHTML='';
+        tl.forEach(function(t){ const sp=document.createElement('span'); sp.className='pm-titolo'; sp.textContent=t; titEl.appendChild(sp); });
+        if(titWrap) titWrap.style.display = tl.length ? '' : 'none';
+      }
       // Tags from member card
       const tagsEl=document.getElementById('pm-tags');
       if(tagsEl){
@@ -2032,6 +2051,7 @@
         document.getElementById('ef-instagram').value=p.instagram||'';
         document.getElementById('ef-website').value=p.website||'';
         document.getElementById('ef-courses').value=p.courses||'';
+        window._boyleSetTitoli && window._boyleSetTitoli(p.titoli);
         document.getElementById('ef-speaker').checked=!!p.speaker;
         document.getElementById('ef-podcast').checked=!!p.podcast;
         document.getElementById('ef-research').checked=!!p.research;
@@ -2064,6 +2084,7 @@
         instagram: document.getElementById('ef-instagram').value.trim(),
         website: document.getElementById('ef-website').value.trim(),
         courses: document.getElementById('ef-courses').value.trim(),
+        titoli: (window._boyleGetTitoli ? window._boyleGetTitoli() : ''),
         speaker: document.getElementById('ef-speaker').checked ? 'true' : 'false',
         podcast: document.getElementById('ef-podcast').checked ? 'true' : 'false',
         research: document.getElementById('ef-research').checked ? 'true' : 'false'
@@ -2073,7 +2094,7 @@
         name:currentKey, bio:payload.bio, linkedin:payload.linkedin,
         researchgate:payload.researchgate, scholar:payload.scholar, orcid:payload.orcid,
         twitter:payload.twitter, instagram:payload.instagram, website:payload.website,
-        courses:payload.courses,
+        courses:payload.courses, titoli:payload.titoli,
         speaker: payload.speaker === 'true',
         podcast: payload.podcast === 'true',
         research: payload.research === 'true',
@@ -2916,6 +2937,35 @@
     draw();
   })();
   </script>
+  <script>
+  /* Titoli e certificazioni nel modulo di modifica del profilo: stesso elenco della candidatura */
+  (function () {
+    var src = document.getElementById('candTitoli'), dst = document.getElementById('efTitoli'), altro = document.getElementById('ef-titoli-altro');
+    if (!src || !dst) return;
+    src.querySelectorAll('.cand-tit__grp').forEach(function (g) { dst.appendChild(g.cloneNode(true)); });
+    function count() { dst.querySelectorAll('.cand-tit__grp').forEach(function (g) { var n = g.querySelectorAll('input:checked').length; g.querySelector('summary b').textContent = n ? n + ' \u2713' : ''; }); }
+    dst.addEventListener('change', count);
+    window._boyleSetTitoli = function (v) {
+      var list = (Array.isArray(v) ? v : String(v || '').split(';')).map(function (t) { return String(t).trim(); }).filter(Boolean), rest = [];
+      dst.querySelectorAll('input[type=checkbox]').forEach(function (c) { c.checked = false; });
+      list.forEach(function (t) {
+        var hit = Array.prototype.filter.call(dst.querySelectorAll('input[type=checkbox]'), function (c) { return c.value === t; })[0];
+        if (hit) hit.checked = true; else rest.push(t);
+      });
+      altro.value = rest.join('; '); count();
+    };
+    window._boyleGetTitoli = function () {
+      var v = Array.prototype.map.call(dst.querySelectorAll('input[type=checkbox]:checked'), function (c) { return c.value; });
+      altro.value.split(';').forEach(function (t) { if (t.trim()) v.push(t.trim()); });
+      return v.join('; ');
+    };
+  })();
+  </script>
+  <style>
+    .profile-titoli{display:flex;flex-wrap:wrap;gap:8px}
+    .pm-titolo{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:.78rem;line-height:1.3;color:#eaf7ff;background:linear-gradient(135deg,rgba(47,214,176,.16),rgba(123,228,255,.10));border:1px solid rgba(47,214,176,.45)}
+    .pm-titolo::before{content:'\2605';color:#2fd6b0;font-size:.7rem}
+  </style>
   <script>
   /* "Non ricordo il mio codice": la risposta e' sempre la stessa, il codice arriva solo all'email registrata */
   (function () {
