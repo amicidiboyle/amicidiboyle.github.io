@@ -567,11 +567,43 @@
             <input id="cand-role" name="ruolo" type="text" list="cand-role-list" autocomplete="off" placeholder="Es. Medico iperbarico, infermiere di area critica, tecnico iperbarico" />
             <datalist id="cand-role-list"><option value="Medico"></option><option value="Medico iperbarico"></option><option value="Medico specializzando"></option><option value="Infermiere"></option><option value="Infermiere di area critica"></option><option value="Infermiere iperbarico"></option><option value="Soccorritore / Paramedico"></option><option value="Tecnico iperbarico"></option><option value="Tecnico sanitario"></option><option value="Fisioterapista"></option><option value="Psicologo"></option><option value="Farmacista"></option><option value="Biologo"></option><option value="Ricercatore"></option><option value="Ingegnere"></option><option value="Ingegnere biomedico"></option><option value="Militare"></option><option value="Pilota"></option></datalist>
           </div>
-          <div class="field field--full">
-            <label for="cand-titoli" data-i18n="r_cand_label_titoli">TITOLI E CERTIFICAZIONI (FACOLTATIVO)</label>
-            <input id="cand-titoli" name="titoli" type="text" placeholder="Es. DMAC, ECHM-EDTC 2D, Master in medicina subacquea e iperbarica, AME, Diploma di Medicina di Montagna" />
-            <p style="font-size:.72rem;color:rgba(237,247,255,.45);margin-top:4px;" data-i18n="r_cand_titoli_hint">Diplomi, master e certificazioni riconosciute nel tuo ambito. Li verifichiamo insieme alla candidatura.</p>
+          <div class="field field--full cand-tit" id="candTitoli">
+            <label data-i18n="r_cand_label_titoli">TITOLI E CERTIFICAZIONI (FACOLTATIVO)</label>
+            <p class="cand-tags__hint" data-i18n="r_cand_titoli_hint">Spunta i titoli che possiedi: li verifichiamo insieme alla candidatura.</p>
+            <details class="cand-tit__grp"><summary>Subacquea e iperbarica<b></b></summary><p class="cand-tit__sub">Nazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Specializzazione in Medicina del nuoto e delle attività subacquee" /> <span>Specializzazione in Medicina del nuoto e delle attività subacquee</span></label><label class="cand-tit__opt"><input type="checkbox" value="Master universitario in medicina subacquea e iperbarica" /> <span>Master universitario in medicina subacquea e iperbarica</span></label><label class="cand-tit__opt"><input type="checkbox" value="Infermiere o tecnico iperbarico con corso riconosciuto" /> <span>Infermiere o tecnico iperbarico con corso riconosciuto</span></label></div><p class="cand-tit__sub">Internazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Medical Examiner of Divers (ECHM-EDTC livello 1)" /> <span>Medical Examiner of Divers (ECHM-EDTC livello 1)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Diving Medicine Physician (ECHM-EDTC livello 2D)" /> <span>Diving Medicine Physician (ECHM-EDTC livello 2D)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Hyperbaric Medicine Physician (ECHM-EDTC livello 2H)" /> <span>Hyperbaric Medicine Physician (ECHM-EDTC livello 2H)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Expert in Diving and Hyperbaric Medicine (ECHM-EDTC livello 3)" /> <span>Expert in Diving and Hyperbaric Medicine (ECHM-EDTC livello 3)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Medical Examiner DMAC (corso approvato DMAC)" /> <span>Medical Examiner DMAC (corso approvato DMAC)</span></label><label class="cand-tit__opt"><input type="checkbox" value="SPUMS Diploma in Diving and Hyperbaric Medicine" /> <span>SPUMS Diploma in Diving and Hyperbaric Medicine</span></label><label class="cand-tit__opt"><input type="checkbox" value="Board certification Undersea and Hyperbaric Medicine (ABPM, USA)" /> <span>Board certification Undersea and Hyperbaric Medicine (ABPM, USA)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Certified Hyperbaric Technologist (CHT)" /> <span>Certified Hyperbaric Technologist (CHT)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Certified Hyperbaric Registered Nurse (CHRN)" /> <span>Certified Hyperbaric Registered Nurse (CHRN)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Istruttore DAN" /> <span>Istruttore DAN</span></label></div></details>
+            <details class="cand-tit__grp"><summary>Aeronautica e spazio<b></b></summary><p class="cand-tit__sub">Nazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Specializzazione in Medicina aeronautica e spaziale" /> <span>Specializzazione in Medicina aeronautica e spaziale</span></label><label class="cand-tit__opt"><input type="checkbox" value="Master o corso di perfezionamento in medicina aeronautica e spaziale" /> <span>Master o corso di perfezionamento in medicina aeronautica e spaziale</span></label><label class="cand-tit__opt"><input type="checkbox" value="Ufficiale medico / Flight Surgeon dell&#x27;Aeronautica Militare" /> <span>Ufficiale medico / Flight Surgeon dell&#x27;Aeronautica Militare</span></label></div><p class="cand-tit__sub">Internazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Esaminatore aeromedico AME (EASA)" /> <span>Esaminatore aeromedico AME (EASA)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Diploma in Aviation Medicine (DAvMed)" /> <span>Diploma in Aviation Medicine (DAvMed)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Board certification Aerospace Medicine (ABPM, USA)" /> <span>Board certification Aerospace Medicine (ABPM, USA)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Flight Surgeon" /> <span>Flight Surgeon</span></label></div></details>
+            <details class="cand-tit__grp"><summary>Montagna, spedizioni e soccorso<b></b></summary><p class="cand-tit__sub">Nazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Medico o tecnico CNSAS" /> <span>Medico o tecnico CNSAS</span></label></div><p class="cand-tit__sub">Internazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Diploma di Medicina di Montagna (UIAA/ICAR/ISMM)" /> <span>Diploma di Medicina di Montagna (UIAA/ICAR/ISMM)</span></label><label class="cand-tit__opt"><input type="checkbox" value="Diploma in Expedition and Wilderness Medicine" /> <span>Diploma in Expedition and Wilderness Medicine</span></label><label class="cand-tit__opt"><input type="checkbox" value="Fellowship Academy of Wilderness Medicine (FAWM)" /> <span>Fellowship Academy of Wilderness Medicine (FAWM)</span></label></div></details>
+            <details class="cand-tit__grp"><summary>Emergenza e area critica<b></b></summary><p class="cand-tit__sub">Nazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Specializzazione in Anestesia e Rianimazione" /> <span>Specializzazione in Anestesia e Rianimazione</span></label><label class="cand-tit__opt"><input type="checkbox" value="Specializzazione in Medicina d&#x27;Emergenza-Urgenza" /> <span>Specializzazione in Medicina d&#x27;Emergenza-Urgenza</span></label><label class="cand-tit__opt"><input type="checkbox" value="Master in area critica" /> <span>Master in area critica</span></label></div><p class="cand-tit__sub">Internazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Istruttore ATLS, ALS o PHTLS" /> <span>Istruttore ATLS, ALS o PHTLS</span></label></div></details>
+            <details class="cand-tit__grp"><summary>Operativo e ricerca<b></b></summary><p class="cand-tit__sub">Nazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="Dottorato di ricerca (PhD)" /> <span>Dottorato di ricerca (PhD)</span></label></div><p class="cand-tit__sub">Internazionali</p><div class="cand-tit__list"><label class="cand-tit__opt"><input type="checkbox" value="TCCC (Tactical Combat Casualty Care)" /> <span>TCCC (Tactical Combat Casualty Care)</span></label></div></details>
+            <input id="cand-titoli-altro" type="text" placeholder="Altri titoli riconosciuti (facoltativo)" style="margin-top:8px" />
+            <input type="hidden" name="titoli" id="cand-titoli" />
           </div>
+          <style>
+            .cand-tit__grp{border:1px solid rgba(123,228,255,.18);border-radius:10px;margin:6px 0;background:rgba(8,26,62,.45)}
+            .cand-tit__grp summary{cursor:pointer;padding:9px 12px;font-size:.84rem;color:rgba(237,247,255,.88);list-style:none;display:flex;justify-content:space-between;align-items:center}
+            .cand-tit__grp summary::-webkit-details-marker{display:none}
+            .cand-tit__grp summary::after{content:'+';color:#7be4ff;font-size:1rem}
+            .cand-tit__grp[open] summary::after{content:'\2212'}
+            .cand-tit__grp summary b{margin-left:auto;margin-right:10px;font-size:.72rem;color:#2fd6b0}
+            .cand-tit__list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 14px;padding:4px 12px 12px}
+            .cand-tit__opt{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;line-height:1.35;color:rgba(237,247,255,.8);cursor:pointer;text-transform:none;letter-spacing:0;font-weight:400}
+            .cand-tit__sub{margin:6px 12px 2px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:#7be4ff;opacity:.8}
+            .cand-tit__opt input{width:auto;margin-top:2px;accent-color:#2fd6b0;flex:none}
+          </style>
+          <script>
+          (function () {
+            var box = document.getElementById('candTitoli'); if (!box) return;
+            var hid = document.getElementById('cand-titoli'), altro = document.getElementById('cand-titoli-altro');
+            function sync() {
+              box.querySelectorAll('.cand-tit__grp').forEach(function (g) { var n = g.querySelectorAll('input:checked').length; g.querySelector('summary b').textContent = n ? n + ' \u2713' : ''; });
+              var v = Array.prototype.map.call(box.querySelectorAll('input[type=checkbox]:checked'), function (c) { return c.value; });
+              if (altro.value.trim()) v.push(altro.value.trim());
+              hid.value = v.join('; ');
+            }
+            box.addEventListener('change', sync); altro.addEventListener('input', sync);
+            var f = document.getElementById('network-form'); if (f) f.addEventListener('reset', function () { setTimeout(sync, 0); });
+          })();
+          </script>
           <div class="field field--full cand-tags" id="candTags">
             <label data-i18n="r_cand_label_tags">AREE DI COMPETENZA *</label>
             <p class="cand-tags__hint" data-i18n="r_cand_tags_hint">Apri un'area e scegli le voci che ti descrivono. La prima che scegli decide il gruppo in cui comparirai nella Rete.</p>
@@ -1715,7 +1747,7 @@
     const city  = (document.getElementById('cand-city')?.value||'Italia').trim();
     const li    = (document.getElementById('cand-linkedin')?.value||'').trim();
     const focus = (document.getElementById('cand-interest')?.value||'').trim();
-    const titoli = (document.getElementById('cand-titoli')?.value||'').trim();
+    const titoli = (document.getElementById('cand-titoli')?.value||'').split(';').map(t => t.trim()).filter(Boolean);
     const slug  = slugify(name) || 'nuovo-membro';
     let parts   = [];
     if (role)  parts.push(role);
@@ -2322,7 +2354,7 @@
         'r_join_title':'Connettiamo menti brillanti',
         'r_cand_label_name':'NOME E COGNOME',
         'r_cand_label_affil':'AFFILIAZIONE',
-        'r_cand_label_qual':'QUALIFICA PROFESSIONALE','r_cand_label_titoli':'TITOLI E CERTIFICAZIONI (FACOLTATIVO)','r_cand_titoli_hint':'Diplomi, master e certificazioni riconosciute nel tuo ambito. Li verifichiamo insieme alla candidatura.',
+        'r_cand_label_qual':'QUALIFICA PROFESSIONALE','r_cand_label_titoli':'TITOLI E CERTIFICAZIONI (FACOLTATIVO)','r_cand_titoli_hint':'Spunta i titoli che possiedi: li verifichiamo insieme alla candidatura.',
         'r_cand_label_area':'ALTRO DA AGGIUNGERE (FACOLTATIVO)',
         'r_cand_label_city':'CIT\u00c0 / NAZIONE',
         'r_cand_label_li':'PROFILO LINKEDIN',
@@ -2506,7 +2538,7 @@
         'r_join_title':'Connecting brilliant minds',
         'r_cand_label_name':'FULL NAME',
         'r_cand_label_affil':'AFFILIATION',
-        'r_cand_label_qual':'PROFESSIONAL QUALIFICATION','r_cand_label_titoli':'QUALIFICATIONS AND CERTIFICATIONS (OPTIONAL)','r_cand_titoli_hint':'Diplomas, masters and recognised certifications in your field. We check them together with your application.',
+        'r_cand_label_qual':'PROFESSIONAL QUALIFICATION','r_cand_label_titoli':'QUALIFICATIONS AND CERTIFICATIONS (OPTIONAL)','r_cand_titoli_hint':'Tick the qualifications you hold: we check them together with your application.',
         'r_cand_label_area':'ANYTHING ELSE TO ADD (OPTIONAL)',
         'r_cand_label_city':'CITY / COUNTRY',
         'r_cand_label_li':'LINKEDIN PROFILE',
