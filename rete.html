@@ -564,7 +564,8 @@
           </div>
           <div class="field">
             <label for="cand-role" data-i18n="r_cand_label_qual">QUALIFICA PROFESSIONALE</label>
-            <input id="cand-role" name="ruolo" type="text" placeholder="Es. Medico iperbarico, ricercatore, ingegnere biomedico" />
+            <input id="cand-role" name="ruolo" type="text" list="cand-role-list" autocomplete="off" placeholder="Es. Medico iperbarico, infermiere di area critica, tecnico iperbarico" />
+            <datalist id="cand-role-list"><option value="Medico"></option><option value="Medico iperbarico"></option><option value="Medico specializzando"></option><option value="Infermiere"></option><option value="Infermiere di area critica"></option><option value="Infermiere iperbarico"></option><option value="Soccorritore / Paramedico"></option><option value="Tecnico iperbarico"></option><option value="Tecnico sanitario"></option><option value="Fisioterapista"></option><option value="Psicologo"></option><option value="Farmacista"></option><option value="Biologo"></option><option value="Ricercatore"></option><option value="Ingegnere"></option><option value="Ingegnere biomedico"></option><option value="Militare"></option><option value="Pilota"></option></datalist>
           </div>
           <div class="field field--full cand-tags" id="candTags">
             <label data-i18n="r_cand_label_tags">AREE DI COMPETENZA *</label>
@@ -678,16 +679,38 @@
             <label for="amici-background">CHI SEI</label>
             <select id="amici-background" name="background">
               <option value="">Seleziona il tuo background</option>
-              <option value="Studente di medicina">Studente di medicina</option>
-              <option value="Medico / Clinico">Medico / Clinico</option>
-              <option value="Infermiere / Paramedico">Infermiere / Paramedico</option>
-              <option value="Ingegnere / Tecnico">Ingegnere / Tecnico</option>
-              <option value="Operatore del soccorso">Operatore del soccorso</option>
-              <option value="Subacqueo / Istruttore diving">Subacqueo / Istruttore diving</option>
-              <option value="Ricercatore / Accademico">Ricercatore / Accademico</option>
-              <option value="Appassionato di ambienti estremi">Appassionato di ambienti estremi</option>
-              <option value="Giornalista / Divulgatore">Giornalista / Divulgatore</option>
-              <option value="Altro">Altro</option>
+              <optgroup label="Professioni sanitarie">
+                <option value="Medico / Clinico">Medico / Clinico</option>
+                <option value="Medico specializzando">Medico specializzando</option>
+                <option value="Infermiere">Infermiere</option>
+                <option value="Soccorritore / Paramedico">Soccorritore / Paramedico</option>
+                <option value="Tecnico iperbarico">Tecnico iperbarico</option>
+                <option value="Tecnico sanitario (TSRM, laboratorio, perfusionista…)">Tecnico sanitario (TSRM, laboratorio, perfusionista…)</option>
+                <option value="Fisioterapista">Fisioterapista</option>
+                <option value="Psicologo">Psicologo</option>
+                <option value="Farmacista">Farmacista</option>
+                <option value="Biologo / Biotecnologo">Biologo / Biotecnologo</option>
+                <option value="Odontoiatra">Odontoiatra</option>
+                <option value="Altra professione sanitaria">Altra professione sanitaria</option>
+              </optgroup>
+              <optgroup label="Studenti">
+                <option value="Studente di medicina">Studente di medicina</option>
+                <option value="Studente delle professioni sanitarie">Studente delle professioni sanitarie</option>
+                <option value="Studente di ingegneria o scienze">Studente di ingegneria o scienze</option>
+              </optgroup>
+              <optgroup label="Tecnica, ricerca e operatività">
+                <option value="Ricercatore / Accademico">Ricercatore / Accademico</option>
+                <option value="Ingegnere / Tecnico">Ingegnere / Tecnico</option>
+                <option value="Militare / Forze armate">Militare / Forze armate</option>
+                <option value="Operatore del soccorso (VVF, CNSAS, Protezione civile)">Operatore del soccorso (VVF, CNSAS, Protezione civile)</option>
+                <option value="Pilota / Personale di volo">Pilota / Personale di volo</option>
+                <option value="Subacqueo / Istruttore diving">Subacqueo / Istruttore diving</option>
+              </optgroup>
+              <optgroup label="Altri profili">
+                <option value="Appassionato di ambienti estremi">Appassionato di ambienti estremi</option>
+                <option value="Giornalista / Divulgatore">Giornalista / Divulgatore</option>
+                <option value="Altro">Altro</option>
+              </optgroup>
             </select>
           </div>
           <div class="field field--full">
