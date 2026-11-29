@@ -1006,3 +1006,12 @@ html.hero-video-on .site-header { -webkit-backdrop-filter: none; backdrop-filter
 }
 
 @keyframes heroFadeUpSoft { from { opacity: .25; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* trailer Hypercare accanto alla card dell'evento */
+.appt-card--video { background: rgba(2, 8, 20, .82); }
+.appt-card--video:hover { transform: none; }
+.appt-video { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; background: #000; min-height: 0; }
+.appt-video video { display: block; width: 100%; height: auto; max-height: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: #000; }
+.appt-video__cap { padding: 14px 20px 16px; border-top: 1px solid rgba(160,230,255,.12); }
+.appt-video__k { margin: 0 0 4px; font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--cyan-2, #7be4ff); }
+.appt-video__t { margin: 0; font-size: .9rem; line-height: 1.4; color: var(--soft, #cfe6f5); }
