@@ -1790,12 +1790,7 @@
     try {
       const res = await fetch(netForm.action, {
         method: 'POST',
-        body: (function () {
-          const fd = new FormData(netForm);
-          const t = (fd.get('titoli') || '').toString().trim();
-          if (t) fd.set('presentazione', ((fd.get('presentazione') || '').toString().trim() + '\n\nTitoli e certificazioni: ' + t).trim());
-          return fd;
-        })(),
+        body: new FormData(netForm),
         headers: { 'Accept': 'application/json' }
       });
       if (res.ok) {
