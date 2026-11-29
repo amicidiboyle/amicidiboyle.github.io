@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="nav-tools.css?v=20261026e" />
   <link rel="stylesheet" href="barometro.css?v=20261026b" />
   <link rel="preload" as="script" href="site-header.js?v=20261110a" />
-  <link rel="stylesheet" href="site-header.css?v=20261110b" />
+  <link rel="stylesheet" href="site-header.css?v=20261129a" />
   <link rel="stylesheet" href="site-index.css?v=20261106m" />
 </head>
 <body>
@@ -1432,11 +1432,16 @@
       return (sprites[key] = c);
     }
 
-    var last = 0, STEP = 1000 / 30; /* 30 fotogrammi al secondo bastano per un pulviscolo lento */
+    var lite = document.documentElement.classList.contains('sh-lite');
+    if (lite) motes.length = Math.round(motes.length * 0.6);
+    var last = 0, STEP = 1000 / (lite ? 20 : 30); /* pulviscolo lento: 30 fotogrammi al secondo, 20 sui computer deboli */
+    var scrolling = 0;
+    window.addEventListener('scroll', function(){ scrolling = performance.now(); }, {passive:true});
     function draw(t){
       raf = requestAnimationFrame(draw);
       t = t || performance.now();
       if (last && t - last < STEP) return;
+      if (t - scrolling < 180) return; /* durante lo scorrimento il pulviscolo si ferma: tutta la potenza va alla pagina */
       var k = last ? Math.min(3, (t - last) / 16.7) : 1; /* stessa velocita' di prima */
       last = t;
       ctx.clearRect(0,0,W,H);

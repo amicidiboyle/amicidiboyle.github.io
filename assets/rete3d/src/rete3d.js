@@ -128,7 +128,7 @@ export function createNetwork(stage, { members, founders, friends = [], onSelect
   canvas.className = 'r3d-canvas'; canvas.setAttribute('aria-hidden', 'true');
   stage.prepend(canvas);
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: !mobile, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mobile ? 1.6 : 1.75));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, document.documentElement.classList.contains('sh-lite') ? 1.25 : mobile ? 1.6 : 1.75));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(50, 1, 0.05, 120);

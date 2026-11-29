@@ -161,3 +161,11 @@ html.sh-lite .sh { background: rgba(3,14,32,.96); }
 .bb-footer + .sh-social { margin-top: 0; padding: 0 0 30px; border-top: 0; position: relative; z-index: 2; }
 @media (prefers-reduced-motion: reduce) { .sh-social a { transition: none; } .sh-social a:hover { transform: none; } }
 @media (max-width: 760px) { .sh-social { gap: 8px; padding-bottom: 76px; } }
+
+/* prestazioni (29 nov 2026): sui computer meno potenti le decorazioni che si muovono di continuo
+   restano ferme nella loro posa; le animazioni di comparsa e i contenuti restano invariati */
+html.sh-lite .sh__orb, html.sh-lite .sh__orb * { animation: none !important; }
+html.sh-lite .gx-arcs path, html.sh-lite .gx-nodes circle, html.sh-lite .gx-stars, html.sh-lite .gx-eq i,
+html.sh-lite .ax-visual--sonar span, html.sh-lite .btn-electric, html.sh-lite .btn-electric::before,
+html.sh-lite .btn-electric::after, html.sh-lite .btn-ghost, html.sh-lite .btn-ghost::before, html.sh-lite .btn-ghost::after,
+html.sh-lite .timeline, html.sh-lite .timeline-card::before, html.sh-lite .timeline-card::after { animation-play-state: paused !important; }

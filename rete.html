@@ -65,7 +65,7 @@
   <link rel="stylesheet" href="assets/rete3d/rete3d.css?v=20261102e" />
   <link rel="stylesheet" href="barometro.css?v=20261026a" />
   <link rel="preload" as="script" href="site-header.js?v=20261110a" />
-  <link rel="stylesheet" href="site-header.css?v=20261110b" />
+  <link rel="stylesheet" href="site-header.css?v=20261129a" />
   <link rel="stylesheet" href="site-index.css?v=20261106m" />
 </head>
 <body>
@@ -1284,7 +1284,14 @@
     const MAX_D  = 180;   // distanza massima per connessione
     const MAX_D2 = MAX_D * MAX_D;
 
+    const lite = document.documentElement.classList.contains('sh-lite');
+    let lastT = 0, scrollT = 0;
+    window.addEventListener('scroll', () => { scrollT = performance.now(); }, {passive:true});
     function draw(t) {
+      t = t || performance.now();
+      // 30 fotogrammi al secondo bastano; fermo durante lo scorrimento; sui computer deboli un solo fotogramma ogni 2 secondi
+      if (lastT && (t - lastT < (lite ? 2000 : 33) || t - scrollT < 180)) { if (!document.hidden) rafId = requestAnimationFrame(draw); return; }
+      lastT = t;
       const ofs = scrollY;  // offset scroll per far scorrere i nodi con la pagina
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
@@ -2878,7 +2885,7 @@
  ]
 }
 </script>
-  <script type="module" src="assets/rete3d/app.js?v=20261110a"></script>
+  <script type="module" src="assets/rete3d/app.js?v=20261129a"></script>
   <script>
   /* Amici di Boyle: foto e descrizione solo se si sceglie di comparire nella sfera */
   (function () {
