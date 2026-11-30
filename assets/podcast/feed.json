@@ -34,17 +34,28 @@
     "21a76075-a59e-43e3-91b5-86461d56ddcb",
     "1d5217a0-51d8-4e5c-aa2d-e6c37798e10e",
     "95a7fe8e-2a52-4c93-bac3-873ab28d6f74",
-    "ed636409-1417-4d42-a461-37e2f47f1765"
+    "ed636409-1417-4d42-a461-37e2f47f1765",
+    "e46fc027-6507-4f35-a642-be7a766036ed"
   ],
-  "new": [],
+  "new": [
+    {
+      "guid": "e46fc027-6507-4f35-a642-be7a766036ed",
+      "title": "Tra Abisso e Vuoto Ep.15 St. 3",
+      "date": "2026-11-29",
+      "desc": "una risalita tra due estremi della pressione",
+      "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/129911320/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fd511eea4-f742-ca63-2f7a-f061155be9d6.mp3",
+      "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/Tra-Abisso-e-Vuoto-Ep-15-St--3-e3sr32o",
+      "spotify_id": ""
+    }
+  ],
   "latest": {
-    "guid": "9b54fcc7-eb60-4233-9f43-32186c12cea3",
-    "title": "Le leggi dei Gas: Boyle Charles e Gay-Lussac Ep.13 St.3",
-    "date": "2026-08-23",
-    "desc": "Parleremo delle tre leggi fondamentali dei Gas e dell'equazione dei Gas Ideali che le unisce",
-    "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/124612540/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-23%2F47b3151f-d3ca-d954-f8ea-1fd5d0fb03ba.mp3",
-    "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/Le-leggi-dei-Gas-Boyle-Charles-e-Gay-Lussac-Ep-13-St-3-e3npcfs",
+    "guid": "e46fc027-6507-4f35-a642-be7a766036ed",
+    "title": "Tra Abisso e Vuoto Ep.15 St. 3",
+    "date": "2026-11-29",
+    "desc": "una risalita tra due estremi della pressione",
+    "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/129911320/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fd511eea4-f742-ca63-2f7a-f061155be9d6.mp3",
+    "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/Tra-Abisso-e-Vuoto-Ep-15-St--3-e3sr32o",
     "spotify_id": ""
   },
-  "count": 35
+  "count": 36
 }
