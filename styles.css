@@ -3002,3 +3002,12 @@ html, body { overflow-x: hidden; }
 @media (max-width: 700px) {
   .bb-spotlight { flex-direction: column; text-align: center; padding: 30px 24px; gap: 22px; }
 }
+
+/* ── DICONO DI NOI: scheda in evidenza a tutta larghezza (un evento, più testate) ── */
+.articoli-grid .press-featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 24px; align-items: center; }
+.articoli-grid .press-featured > img { margin-bottom: 0; height: 300px; max-height: 300px; min-height: 300px; }
+.press-featured__links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 6px; }
+@media (max-width: 900px) {
+  .articoli-grid .press-featured { grid-template-columns: 1fr; gap: 0; }
+  .articoli-grid .press-featured > img { margin-bottom: 16px; height: 190px; max-height: 190px; min-height: 190px; }
+}
