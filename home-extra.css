@@ -335,6 +335,11 @@ html.boot .hero *, html.boot .hero *::before, html.boot .hero *::after { animati
   #dicono-di-noi .feature-card h3 { font-size: 1.12rem; line-height: 1.25; }
   #dicono-di-noi .feature-card > img { height: 160px; min-height: 160px; }
 }
+#dicono-di-noi .articoli-grid .press-featured > img { height: auto; min-height: 0; max-height: none; }
+@media (min-width: 1200px) {
+  #dicono-di-noi .articoli-grid .press-featured { grid-template-columns: 340px minmax(0, 1fr); gap: 40px; }
+  #dicono-di-noi .press-featured h3 { font-size: 1.5rem; line-height: 1.25; }
+}
 
 /* ── 7. VIDEO DI SFONDO NELLA HERO ────────────────────────────────── */
 .hero-video {

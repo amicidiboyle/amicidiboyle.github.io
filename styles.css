@@ -3004,10 +3004,10 @@ html, body { overflow-x: hidden; }
 }
 
 /* ── DICONO DI NOI: scheda in evidenza a tutta larghezza (un evento, più testate) ── */
-.articoli-grid .press-featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 24px; align-items: center; }
-.articoli-grid .press-featured > img { margin-bottom: 0; height: 300px; max-height: 300px; min-height: 300px; }
+.articoli-grid .press-featured { grid-column: 1 / -1; display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 32px; align-items: center; }
+.articoli-grid .press-featured > img { margin-bottom: 0; width: 100%; height: auto; max-height: none; min-height: 0; aspect-ratio: 878 / 1240; object-fit: cover; padding: 0; background: none; box-shadow: 0 12px 32px rgba(0,0,0,.45); }
 .press-featured__links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 6px; }
 @media (max-width: 900px) {
   .articoli-grid .press-featured { grid-template-columns: 1fr; gap: 0; }
-  .articoli-grid .press-featured > img { margin-bottom: 16px; height: 190px; max-height: 190px; min-height: 190px; }
+  .articoli-grid .press-featured > img { max-width: 340px; margin: 0 auto 18px; }
 }
