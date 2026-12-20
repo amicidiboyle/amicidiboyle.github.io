@@ -36,9 +36,19 @@
     "95a7fe8e-2a52-4c93-bac3-873ab28d6f74",
     "ed636409-1417-4d42-a461-37e2f47f1765",
     "e46fc027-6507-4f35-a642-be7a766036ed",
-    "521da8ca-1172-4408-be75-ec1f70dcaf1a"
+    "521da8ca-1172-4408-be75-ec1f70dcaf1a",
+    "38356c5f-5ca6-42c2-bf16-77c7617b5f9b"
   ],
   "new": [
+    {
+      "guid": "38356c5f-5ca6-42c2-bf16-77c7617b5f9b",
+      "title": "La Lavatrice",
+      "date": "2026-12-18",
+      "desc": "Ma cosa c'entra la lavatrice in un podcast di subacquea e spazio? lo scoprirai solo ascoltando....",
+      "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/130538616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F6da21be2-c8f0-a389-493c-ea4a0678245b.mp3",
+      "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/La-Lavatrice-e3te7lo",
+      "spotify_id": ""
+    },
     {
       "guid": "521da8ca-1172-4408-be75-ec1f70dcaf1a",
       "title": "Tanti Auguri di Buon Natale",
@@ -59,13 +69,13 @@
     }
   ],
   "latest": {
-    "guid": "521da8ca-1172-4408-be75-ec1f70dcaf1a",
-    "title": "Tanti Auguri di Buon Natale",
-    "date": "2026-12-13",
-    "desc": "La Visita Medica Aeronautica Di Babbo Natale",
-    "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/129908950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fb4322599-a02e-d17b-8756-9aeecbe4f920.mp3",
-    "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/Tanti-Auguri-di-Buon-Natale-e3sr0om",
+    "guid": "38356c5f-5ca6-42c2-bf16-77c7617b5f9b",
+    "title": "La Lavatrice",
+    "date": "2026-12-18",
+    "desc": "Ma cosa c'entra la lavatrice in un podcast di subacquea e spazio? lo scoprirai solo ascoltando....",
+    "audio": "https://anchor.fm/s/103fe6a4c/podcast/play/130538616/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-2%2F6da21be2-c8f0-a389-493c-ea4a0678245b.mp3",
+    "link": "https://podcasters.spotify.com/pod/show/luigi8155/episodes/La-Lavatrice-e3te7lo",
     "spotify_id": ""
   },
-  "count": 37
+  "count": 38
 }
