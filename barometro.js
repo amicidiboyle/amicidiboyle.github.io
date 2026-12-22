@@ -16,7 +16,7 @@
       text: 'Appuntamenti della Rete, congressi internazionali e il meglio della letteratura sugli ambienti estremi, dagli abissi all’orbita. Una mail ogni due mesi, niente di più.',
       ph: 'La tua email', label: 'Indirizzo email', btn: 'Iscriviti',
       note: 'Ti chiederemo di confermare l’iscrizione via email. Puoi cancellarti in ogni momento. <a href="privacy.html">Privacy</a>',
-      read: 'Leggi il N. 1 · Ottobre 2026 →', readHref: 'newsletter/2026-10.html',
+      read: 'Leggi il N. 2 · Speciale Natale →', readHref: 'newsletter/2026-12.html',
       ok: 'Quasi fatto: controlla la tua casella e conferma l’iscrizione.',
       bad: 'Controlla l’indirizzo email.', err: 'Non è stato possibile completare l’iscrizione. Riprova tra poco o scrivi a newsletter@amicidiboyle.it.',
       dial: ['TEMPESTA', 'PIOGGIA', 'VARIABILE', 'BELLO']
@@ -27,7 +27,7 @@
       text: 'Network events, international congresses and the best of the literature on extreme environments, from the deep sea to orbit. One email every two months, nothing more.',
       ph: 'Your email', label: 'Email address', btn: 'Subscribe',
       note: 'We will ask you to confirm by email. You can unsubscribe at any time. <a href="privacy.html">Privacy</a>',
-      read: 'Read No. 1 · October 2026 →', readHref: 'newsletter/2026-10-en.html',
+      read: 'Read No. 2 · Christmas special →', readHref: 'newsletter/2026-12-en.html',
       ok: 'Almost done: check your inbox and confirm your subscription.',
       bad: 'Please check your email address.', err: 'We could not complete your subscription. Please try again later or write to newsletter@amicidiboyle.it.',
       dial: ['STORMY', 'RAIN', 'CHANGE', 'FAIR']
