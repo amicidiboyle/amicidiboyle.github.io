@@ -104,14 +104,17 @@
     var start = new Date(card.getAttribute('data-start'));
     var end = new Date(card.getAttribute('data-end') || card.getAttribute('data-start'));
     var title = card.getAttribute('data-title') || 'Evento';
+    /* evento a giornate intere: la data va scritta nel fuso italiano, la fine è il giorno dopo */
+    var allDay = card.hasAttribute('data-allday');
+    function dayOf(d, add) { return new Date(d.getTime() + 3600000 + add * 86400000).toISOString().slice(0, 10).replace(/-/g, ''); }
     var url = 'https://www.amicidiboyle.it/eventi.html';
     var lines = [
       'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Gli Amici di Boyle//Eventi//IT', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
       'BEGIN:VEVENT',
       'UID:' + icsDate(start) + '-' + title.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '@amicidiboyle.it',
       'DTSTAMP:' + icsDate(new Date()),
-      'DTSTART:' + icsDate(start),
-      'DTEND:' + icsDate(end),
+      allDay ? 'DTSTART;VALUE=DATE:' + dayOf(start, 0) : 'DTSTART:' + icsDate(start),
+      allDay ? 'DTEND;VALUE=DATE:' + dayOf(end, 1) : 'DTEND:' + icsDate(end),
       'SUMMARY:' + icsText(title),
       'LOCATION:' + icsText(card.getAttribute('data-place') || ''),
       'DESCRIPTION:' + icsText('Gli Amici di Boyle · ' + url),
