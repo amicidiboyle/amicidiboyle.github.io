@@ -211,13 +211,10 @@
   .evx-video video { width: auto; height: auto; max-width: 78%; max-height: 72vh; border-radius: 12px; }
 }
 
-/* loghi dei patrocini e degli enti */
-.evx-ptn { margin: 0 0 20px; }
-.evx-ptn__lbl { margin: 0 0 8px; font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--r-soft); }
-.evx-ptn__row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
-.evx-ptn__row img { display: block; width: auto; height: 42px; }
-.evx-ptn__row--inst { width: fit-content; padding: 12px 20px; margin-bottom: 16px; border-radius: 14px; background: #fff; }
-.evx-ptn__row--inst img { height: 62px; }
+/* loghi dei patrocini e degli enti: una riga sola, piccoli */
+.evx-ptn { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin: 0 0 18px; }
+.evx-ptn img { display: block; width: auto; height: 28px; }
+.evx-ptn__inst { display: inline-flex; align-items: center; gap: 12px; padding: 4px 10px; border-radius: 8px; background: #fff; }
 
 /* evento con immagine orizzontale (EUDI) */
 .evx-card--banner { grid-template-columns: 400px minmax(0, 1fr); }
@@ -229,7 +226,7 @@
 @media (max-width: 720px) {
   .evx-card--banner { grid-template-columns: 1fr; }
   .evx-card--banner .evx-poster { aspect-ratio: 1092 / 469; }
-  .evx-ptn__row { gap: 14px 20px; }
-  .evx-ptn__row img { height: 38px; }
-  .evx-ptn__row--inst img { height: 56px; }
+  .evx-ptn { gap: 8px 12px; }
+  .evx-ptn img { height: 20px; }
+  .evx-ptn__inst { gap: 8px; padding: 3px 7px; }
 }
